@@ -1,0 +1,44 @@
+/* Welcome Page Styles */
+
+.welcome-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+}
+
+.welcome-box {
+    background-color: white;
+    padding: 50px 40px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    width: 360px;
+    text-align: center;
+}
+
+.welcome-box h1 {
+    color: #333333;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.welcome-box p {
+    color: #666666;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.logout-btn {
+    padding: 10px 24px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background-color: #c0392b;
+}
